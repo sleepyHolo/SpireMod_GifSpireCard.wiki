@@ -1,4 +1,3 @@
-# Sideload GSC
 ## Why use sideload
 .gif files are much bigger than .png files. When GifSpireCard (GSC) completes all 75 cards of Ironclad, it will reach 150MB. Using GSC as a dependency of your mod means all cards in GSC need to load, while sideload GSC will only load patches (almost) in GSC.  
 ### Example
